@@ -1,0 +1,23 @@
+* {
+  margin: 0;
+  border: 0;
+  box-sizing: border-box;
+  background-color: black;
+  color: white;
+}
+
+.header-img-1 {
+  width: 1000px;
+  height: 250px;
+}
+
+.title-text-1 {
+  text-align: center;
+}
+
+.otivchiqisim {
+  color: white;
+  display: flex;
+  margin-left: 600px;
+}
+

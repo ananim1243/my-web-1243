@@ -1,0 +1,13 @@
+* {
+  margin: 0;
+  border: 0;
+  box-sizing: border-box;
+  background-color: black;
+  color: white;
+}
+
+.otivchiqisim {
+  color: white;
+  display: flex;
+  margin-left: 600px;
+}
