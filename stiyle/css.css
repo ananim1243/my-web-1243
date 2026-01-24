@@ -2,22 +2,111 @@
   margin: 0;
   border: 0;
   box-sizing: border-box;
-  background-color: black;
-  color: white;
+  /* background-color: black;
+  color: white; */
 }
+
+
+
 
 .header-img-1 {
   width: 1000px;
   height: 250px;
+  
 }
 
 .title-text-1 {
   text-align: center;
+  margin-top: 50px;
 }
 
 .otivchiqisim {
-  color: white;
+  
   display: flex;
   margin-left: 600px;
 }
 
+.main-div-1 {
+  /* background-color: blue; */
+  width: 250px;
+  height: 250px;
+  text-align: center;
+  margin-top: 50px;
+}
+
+.main-div-2 {
+  /* background-color: blue; */
+  width: 250px;
+  height: 250px;
+  margin-left: 50px;
+  text-align: center;
+  margin-top: 50px;
+}
+
+.main-div-3 {
+  /* background-color: blue; */
+  width: 250px;
+  height: 250px;
+  margin-left: 50px;
+  text-align: center;
+  margin-top: 50px;
+}
+
+.main-div-4 {
+  /* background-color: blue; */
+  width: 250px;
+  height: 250px;
+  margin-left: 50px;
+  text-align: center;
+  margin-top: 50px;
+}
+
+.main-div-5 {
+  /* background-color: blue; */
+  width: 250px;
+  height: 250px;
+  margin-left: 50px;
+  text-align: center;
+  margin-top: 50px;
+}
+
+.main-div-6 {
+  display: flex;
+  margin-left: 50px;
+  text-align: center;
+  margin-top: 50px;
+}
+
+.img-1 {
+  width: 250px;
+  height: 150px;
+}
+
+.img-2 {
+  width: 200px;
+  height: 150px;
+}
+
+.img-3 {
+  width: 200px;
+  height: 150px;
+}
+
+.img-4 {
+  width: 200px;
+  height: 150px;
+}
+
+.img-5 {
+  width: 200px;
+  height: 150px;
+}
+
+.footer-div-1 {
+  width: 1600px;
+  height: 500px;
+  /* max-width: 700px;
+  max-height: 500px; */
+  background-color: black;
+  color: white;
+}
