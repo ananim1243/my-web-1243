@@ -2,9 +2,24 @@
   margin: 0;
   border: 0;
   box-sizing: border-box;
-  /* background-color: black;
-  color: white; */
+   background-color: black;
+  color: white; 
 }
+.header-photos {
+  display: flex;
+}
+
+.header-photos-1 {
+  width: 70px;
+  height: 50px;
+  
+}
+
+.header-photos-p {
+  margin-top: 15px;
+}
+
+
 
 .otivchiqisim {
   color: white;
