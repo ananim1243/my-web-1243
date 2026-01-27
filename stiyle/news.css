@@ -26,10 +26,9 @@
   
 }
 
-.news-1 {
-  
+.news {
   width: 500px;
   height: 500px;
-  /* border-radius: 10px; */
-  background-color: blue;
+  background-color: white;
+  color: dodgerblue;
 }
